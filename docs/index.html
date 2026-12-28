@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; connect-src https://api.github.com; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>CronogramaReal: cronogramas do Project no Mac e no Windows</title>
+<meta name="description" content="Abra, monte, nivele, acompanhe e salve cronogramas .mpp no Mac e no Windows, sem o Microsoft Project instalado. Baixe o instalador e o manual.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#faf9f8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1b1a19" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="CronogramaReal">
+<meta property="og:title" content="CronogramaReal: cronogramas do Project no Mac e no Windows">
+<meta property="og:description" content="Abra, monte, nivele, acompanhe e salve cronogramas .mpp, sem o Microsoft Project instalado.">
+<meta property="og:url" content="https://baku01.github.io/CronogramaReal-releases/">
+<meta property="og:image" content="https://baku01.github.io/CronogramaReal-releases/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="O Gráfico de Gantt do CronogramaReal com uma obra de exemplo">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://baku01.github.io/CronogramaReal-releases/">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="estilo.css">
+<script src="pagina.js" defer></script>
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<nav class="faixa" aria-label="Seções da página">
+  <ul>
+    <li><a class="faixa-baixar" href="#baixar">Baixar</a></li>
+    <li><a href="#instalar">Instalar</a></li>
+    <li><a href="#manual">Manual</a></li>
+    <li><a href="#como-e">Como é o uso</a></li>
+    <li><a href="#project">Project</a></li>
+    <li><a href="#nivelamento">Nivelamento</a></li>
+    <li><a href="#relatorios">Relatórios</a></li>
+    <li><a href="#equipe">Equipe</a></li>
+    <li><a href="#assistente">Assistente</a></li>
+    <li><a href="#seguranca">Segurança</a></li>
+    <li><a href="#limites">Limites</a></li>
+    <li><a href="#perguntas">Perguntas</a></li>
+    <li><a href="#novidades">Novidades</a></li>
+  </ul>
+</nav>
+
+<main id="conteudo">
+
+<header class="topo" id="baixar">
+  <div class="topo-texto">
+    <h1><img src="icon.png" width="72" height="72" alt=""> CronogramaReal</h1>
+    <p class="frase">Abra, monte, nivele, acompanhe e salve cronogramas <code>.mpp</code> no Mac e no Windows, sem o Microsoft Project instalado.</p>
+
+    <p class="aviso" id="aviso" role="status" hidden></p>
+    <p class="rotulo" id="rotulo" hidden>Para baixar em outro computador:</p>
+    <div class="botoes" id="botoes">
+      <a class="botao" id="baixar-mac" href="https://github.com/baku01/CronogramaReal-releases/releases/latest/download/CronogramaReal-macOS.dmg">
+        <strong>Baixar para Mac</strong>
+        <span>Só chip Apple (M1 ou mais novo)</span>
+        <span class="tamanho" hidden></span>
+      </a>
+      <a class="botao" id="baixar-windows" href="https://github.com/baku01/CronogramaReal-releases/releases/latest/download/CronogramaReal-Windows.exe">
+        <strong>Baixar para Windows</strong>
+        <span>Windows de 64 bits (x64)</span>
+        <span class="tamanho" hidden></span>
+      </a>
+    </div>
+    <p class="versao"><span id="versao">Os botões baixam sempre a última versão.</span> <a href="#novidades">O que mudou</a></p>
+    <p class="versao">Na primeira vez, o sistema mostra um aviso de segurança. <a href="#instalar">Veja como instalar</a>.</p>
+  </div>
+  <a class="topo-tela" href="screenshots/gantt.png">
+    <img src="screenshots/gantt.png" width="1800" height="1125" alt="O Gráfico de Gantt com uma obra de exemplo: a faixa de opções no alto, a tabela de tarefas à esquerda e as barras à direita. Abre a imagem inteira.">
+  </a>
+</header>
+
+<section class="folha" id="instalar" aria-labelledby="t-instalar">
+  <h2 id="t-instalar">Como instalar</h2>
+  <p>O CronogramaReal não é assinado pela Apple nem tem assinatura digital no Windows. Por isso os dois sistemas mostram um aviso na primeira vez. Baixe o app só por esta página.</p>
+  <div class="colunas" id="instalar-sistemas">
+    <div id="instalar-mac">
+      <h3>No Mac</h3>
+      <ol>
+        <li>Abra o arquivo <code>CronogramaReal-macOS.dmg</code> e arraste o app para a pasta <b>Aplicativos</b>.</li>
+        <li>Abra o app. O macOS bloqueia a primeira abertura: feche o aviso.</li>
+        <li>Vá em <b>Ajustes do Sistema › Privacidade e Segurança</b>, desça até <b>Segurança</b> e clique em <b>Abrir Mesmo Assim</b>.</li>
+        <li>Confirme com a sua senha. Das próximas vezes, ele abre direto.</li>
+      </ol>
+      <details>
+        <summary>O Mac disse que o app está danificado</summary>
+        <p>O arquivo não está estragado: é outra forma do mesmo bloqueio. Abra o <b>Terminal</b>, cole o comando abaixo, aperte Enter e abra o app de novo. O comando tira a marca de “baixado da internet” só do CronogramaReal.</p>
+        <pre id="comando" tabindex="0"><code>xattr -dr com.apple.quarantine /Applications/CronogramaReal.app</code></pre>
+      </details>
+      <details>
+        <summary>Meu Mac tem chip Apple?</summary>
+        <p>Clique na maçã, no canto da tela, e em <b>Sobre Este Mac</b>. Se aparecer <b>Chip Apple M1</b>, M2 ou mais novo, funciona. Se aparecer <b>Processador Intel</b>, não.</p>
+      </details>
+    </div>
+    <div id="instalar-windows">
+      <h3>No Windows</h3>
+      <ol>
+        <li>Abra o arquivo <code>CronogramaReal-Windows.exe</code>.</li>
+        <li>Se aparecer <b>O Windows protegeu o computador</b>, clique em <b>Mais informações</b> e em <b>Executar assim mesmo</b>.</li>
+        <li>Siga o instalador. Ele instala só para o seu usuário e não pede senha de administrador.</li>
+      </ol>
+      <details>
+        <summary>O computador é da empresa e não deixa instalar</summary>
+        <p>A equipe de TI pode bloquear programas sem assinatura digital. Mostre esta página a ela e peça a liberação.</p>
+      </details>
+    </div>
+  </div>
+  <p>Depois de instalado, o app se atualiza: ele baixa a versão nova e pergunta quando reiniciar.</p>
+</section>
+
+<section class="folha" id="manual" aria-labelledby="t-manual">
+  <h2 id="t-manual">Manual do Usuário</h2>
+  <div class="manual">
+    <p>Todas as telas, passo a passo, em português: da primeira tarefa ao Status Report. Explica também como o app calcula as datas e o que ele ainda não faz.</p>
+    <p><a class="botao botao-linha" id="baixar-manual" href="https://github.com/baku01/CronogramaReal-releases/releases/latest/download/Manual_do_Usuario_CronogramaReal.pdf"><strong>Baixar o manual em PDF</strong> <span id="versao-manual">Sempre o da última versão</span></a></p>
+  </div>
+</section>
+
+<section class="folha" id="para-quem" aria-labelledby="t-para-quem">
+  <h2 id="t-para-quem">Para quem planeja obra</h2>
+  <p>O cronograma da obra quase sempre circula em <code>.mpp</code>, o arquivo do Microsoft Project. O CronogramaReal trabalha nesse arquivo e segue o jeito do Project: as mesmas abas, o Gantt no meio e as predecessoras na tabela.</p>
+  <dl class="situacoes">
+    <div><dt>O cliente mandou um <code>.mpp</code> e você não tem o Project.</dt><dd>Abra, edite e salve. O arquivo volta para o cliente em <code>.mpp</code> e abre no Project.</dd></div>
+    <div><dt>Você usa Mac.</dt><dd>O app é o mesmo no Mac e no Windows, sem máquina virtual.</dd></div>
+    <div><dt>A mesma equipe está em três frentes na mesma semana.</dt><dd>O app mostra quem está com trabalho demais e reorganiza as tarefas para caber na equipe que existe.</dd></div>
+    <div><dt>Toda semana você monta o relatório da obra à mão.</dt><dd>O Status Report sai do próprio cronograma: avanço, curva-S, atrasos e histograma, prontos para o PDF.</dd></div>
+  </dl>
+</section>
+
+<section class="folha" id="como-e" aria-labelledby="t-como-e">
+  <h2 id="t-como-e">Um dia de uso</h2>
+  <ol class="passos">
+    <li>
+      <span class="trilho" aria-hidden="true"><i></i></span>
+      <div class="passo-texto"><h3>Abra</h3>
+      <p>Dê dois cliques no <code>.mpp</code> que recebeu ou arraste-o para a janela. Para começar do zero, use <b>Projeto em Branco</b>.</p></div>
+      <a href="screenshots/inicio.png"><img src="screenshots/inicio.png" loading="lazy" width="960" height="292" alt="A tela Início com os cartões Projeto em Branco, Abrir um projeto e Catálogo de Cronogramas"></a>
+    </li>
+    <li>
+      <span class="trilho" aria-hidden="true"><i></i></span>
+      <div class="passo-texto"><h3>Monte</h3>
+      <p>Digite as tarefas ou traga uma planilha do Excel. Informe as durações, ligue as predecessoras e diga quem faz cada uma. As datas são recalculadas a cada edição, e tudo tem desfazer.</p></div>
+      <a href="screenshots/info-tarefa.png"><img src="screenshots/info-tarefa.png" loading="lazy" width="1800" height="1125" alt="A janela Informações da Tarefa com duração, datas, linha de base, trabalho e custo de uma tarefa"></a>
+    </li>
+    <li>
+      <span class="trilho" aria-hidden="true"><i></i></span>
+      <div class="passo-texto"><h3>Nivele</h3>
+      <p>Quando alguém está em duas tarefas ao mesmo tempo, use <b>Recurso › Nivelar</b>. O Gantt de Redistribuição mostra, em dourado, onde cada barra estava e, em azul, onde ficou.</p></div>
+      <a href="screenshots/gantt-nivelamento.png"><img src="screenshots/gantt-nivelamento.png" loading="lazy" width="1800" height="1125" alt="O Gantt de Redistribuição: quatro tarefas mudaram de lugar, com a barra de antes do nivelamento em dourado e a de depois em azul"></a>
+    </li>
+    <li>
+      <span class="trilho" aria-hidden="true"><i></i></span>
+      <div class="passo-texto"><h3>Acompanhe</h3>
+      <p>Guarde a linha de base quando o cronograma for aprovado. Toda semana, informe o andamento. O Gantt de Controle põe o combinado, em cinza, debaixo do que está acontecendo.</p></div>
+      <a href="screenshots/gantt-controle.png"><img src="screenshots/gantt-controle.png" loading="lazy" width="1800" height="1125" alt="O Gantt de Controle com a linha de base em cinza sob as barras e as tarefas críticas em vermelho"></a>
+    </li>
+    <li>
+      <span class="trilho" aria-hidden="true"><i></i></span>
+      <div class="passo-texto"><h3>Entregue</h3>
+      <p>Salve o <code>.mpp</code> para quem usa o Project e gere o <b>Status Report</b> em PDF para a reunião da semana.</p></div>
+      <a href="screenshots/status-report.png"><img src="screenshots/status-report.png" loading="lazy" width="1800" height="1125" alt="O Status Report Semanal com avanço atual, avanço planejado, desvio, término previsto e a curva-S"></a>
+    </li>
+  </ol>
+  <p class="nota">As telas mostram obras de exemplo, com dados inventados. Clique numa imagem para vê-la inteira.</p>
+</section>
+
+<section class="folha" id="project" aria-labelledby="t-project">
+  <h2 id="t-project">Compatibilidade com o Project</h2>
+  <div class="colunas">
+    <div>
+      <p>O app calcula as datas com as regras do Project: calendários, vínculos, restrições, tarefas manuais e andamento. Se alguma data calculada for diferente da que está no arquivo, ele avisa e mantém a do arquivo até uma edição sua alcançar aquela tarefa.</p>
+      <p>Ao salvar por cima de um <code>.mpp</code> do Project 2010 ou mais novo, só muda o que você mudou. Tabelas, macros e formatação que vieram do Project continuam lá. Antes de gravar, o app confere o arquivo montado, tarefa por tarefa.</p>
+      <p>Algumas coisas ainda não vão para o <code>.mpp</code>: fórmulas e listas de valores dos campos personalizados, a linha de base por período e parte da formatação feita no CronogramaReal. A lista completa está no capítulo 14 do manual.</p>
+    </div>
+    <div class="tabela" tabindex="0" role="region" aria-labelledby="leg-formatos">
+      <table>
+        <caption id="leg-formatos">O que ele abre e salva</caption>
+        <thead><tr><th scope="col">Arquivo</th><th scope="col">Abre</th><th scope="col">Salva</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><code>.mpp</code> do Project 2013 ao 365</th><td>Sim</td><td>Sim</td></tr>
+          <tr><th scope="row"><code>.mpp</code> do Project 2010</th><td>Sim</td><td>Em parte: com vínculos, recursos ou calendários novos, alterados ou excluídos, avisa e não salva</td></tr>
+          <tr><th scope="row"><code>.mpp</code> do Project 2007 ou anterior</th><td>Sim</td><td>Sim, no formato atual, por cima do original, com uma cópia <code>.bak</code></td></tr>
+          <tr><th scope="row">XML do Project</th><td>Sim</td><td>Sim</td></tr>
+          <tr><th scope="row"><code>.mpx</code></th><td>Sim</td><td>Não: salve como <code>.mpp</code> ou XML</td></tr>
+          <tr><th scope="row">Arquivo com senha</th><td>Não</td><td>Não</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="folha" id="nivelamento" aria-labelledby="t-nivelamento">
+  <h2 id="t-nivelamento">Nivelamento de recursos</h2>
+  <div class="colunas">
+    <div>
+      <p>Nivelar é atrasar tarefas até que ninguém tenha mais trabalho do que consegue fazer. O app usa as opções do Project: só dentro da folga, dividir tarefas, prioridade, por recurso ou só nas tarefas escolhidas. Se sobrar alguma superalocação, ele lista onde e por quê.</p>
+      <p><b>O resultado é próximo do Project, não idêntico.</b> O método foi ajustado com seis revisões de um cronograma real, de 1.100 a 1.300 tarefas, niveladas pelo Project 365. Nelas, a diferença foi esta; em outros cronogramas, pode ser maior:</p>
+      <table>
+        <tbody>
+          <tr><th scope="row">Diferença média no término do projeto</th><td class="num">0,9 dia</td></tr>
+          <tr><th scope="row">Diferença média no início das tarefas</th><td class="num">4,7 dias úteis</td></tr>
+          <tr><th scope="row">Tarefas que o Project atrasou e o app também</th><td class="num">91%</td></tr>
+          <tr><th scope="row">Tarefas que o nivelamento podia mover, com início até 1 dia útil de diferença</th><td class="num">55,8%</td></tr>
+          <tr><th scope="row">Tarefas que o nivelamento podia mover, com o mesmo início</th><td class="num">30,5%</td></tr>
+        </tbody>
+      </table>
+      <p>Antes de entregar um cronograma nivelado, confira as tarefas críticas. Projetos agendados a partir do término ainda não são nivelados.</p>
+    </div>
+    <a href="screenshots/grafico-recursos.png"><img src="screenshots/grafico-recursos.png" loading="lazy" width="1800" height="1125" alt="O Gráfico de Recursos do Pedreiro: em três semanas ele está em 400%, acima do máximo de 200%, e a parte que passa aparece em vermelho"></a>
+  </div>
+</section>
+
+<section class="folha" id="relatorios" aria-labelledby="t-relatorios">
+  <h2 id="t-relatorios">Acompanhamento e Status Report</h2>
+  <div class="colunas">
+    <div>
+      <p>Com a linha de base guardada e o andamento informado, o Status Report da semana traz:</p>
+      <ul>
+        <li>avanço atual, avanço planejado, desvio e término previsto;</li>
+        <li>curva-S e histograma de mão de obra, semana a semana;</li>
+        <li>todas as atividades atrasadas, com os dias de atraso, e as da próxima semana;</li>
+        <li>ocorrências, riscos, plano de ação e fotos, que você preenche.</li>
+      </ul>
+      <p>Há também relatórios de custo, recursos, marcos e valor agregado, impressão de A4 a A0 e exportação para o Excel.</p>
+      <p class="cuidado"><b>Ao cliente, envie só o <code>.mpp</code> ou o PDF.</b> O arquivo <code>.cronograma.json</code>, que fica ao lado do <code>.mpp</code>, guarda as ocorrências, os riscos e o plano de ação. O mesmo vale para os <code>.bak</code>.</p>
+    </div>
+    <a href="screenshots/status-report-histograma.png"><img src="screenshots/status-report-histograma.png" loading="lazy" width="1800" height="1125" alt="A página Gestão de Recursos do Status Report, com o efetivo e as horas por semana: planejado, real e atualizado"></a>
+  </div>
+</section>
+
+<section class="folha" id="equipe" aria-labelledby="t-equipe">
+  <h2 id="t-equipe">Catálogo de Cronogramas, para equipes</h2>
+  <div class="colunas">
+    <div>
+      <p>Uma empresa pode guardar os cronogramas num banco de dados próprio (PostgreSQL), na rede dela. Todos abrem a mesma versão, sem arquivo indo e vindo por e-mail.</p>
+      <ul>
+        <li>Cada edição é salva no banco alguns segundos depois.</li>
+        <li>Você vê o mouse e a seleção de quem está no mesmo cronograma.</li>
+        <li>Se outra pessoa salvou antes, o app avisa e não grava por cima.</li>
+        <li>Recursos e calendários são os da empresa, iguais em todas as obras.</li>
+        <li>O <code>.mpp</code> é gerado quando alguém precisa dele.</li>
+      </ul>
+      <p>É opcional e precisa de alguém que cuide do banco. O app abre e salva os cronogramas que já estão lá: ainda não cria um novo no banco nem envia um <code>.mpp</code> para ele. A conexão não é criptografada, então use só na rede da empresa.</p>
+    </div>
+    <div class="telas">
+      <a href="screenshots/catalogo.png"><img src="screenshots/catalogo.png" loading="lazy" width="1164" height="441" alt="A lista do Catálogo de Cronogramas, com a situação, o responsável, as datas e o botão Abrir de cada cronograma"></a>
+      <a href="screenshots/presenca.png"><img src="screenshots/presenca.png" loading="lazy" width="1800" height="1125" alt="Um cronograma com o mouse e a seleção de duas outras pessoas, cada uma com o seu nome"></a>
+    </div>
+  </div>
+</section>
+
+<section class="folha" id="assistente" aria-labelledby="t-assistente">
+  <h2 id="t-assistente">Assistente de IA</h2>
+  <div class="colunas colunas-assistente">
+    <div>
+      <p>É uma conversa ao lado do cronograma. Peça “adicione pintura depois do reboco, com 5 dias”, pergunte quais tarefas são críticas ou descreva a obra para ele montar um cronograma inicial.</p>
+      <p>No modo <b>Supervisionado</b>, que é o padrão, cada alteração espera a sua aprovação, e <b>Desfazer tudo</b> volta o que ele fez naquela resposta. Ele pode errar: confira datas, vínculos e recursos antes de entregar.</p>
+      <h3>O que sai do computador</h3>
+      <p>O seu pedido, a conversa, os anexos e os dados do cronograma que ele consultar vão para a Anthropic ou para a OpenAI, conforme a sua escolha. Não use com um cronograma que o contrato proíba de compartilhar.</p>
+      <h3>Quem cobra</h3>
+      <p><b>O uso da IA é pago à parte</b>, direto à Anthropic ou à OpenAI:</p>
+      <ul>
+        <li><b>API:</b> cobrada pelo uso, na conta da sua chave. O app mostra o custo estimado de cada resposta. As assinaturas do Claude e do ChatGPT não cobrem esse uso.</li>
+        <li><b>Claude Code ou Codex CLI:</b> vale o plano da conta em que o programa está logado.</li>
+      </ul>
+      <p>O Assistente é opcional. Sem ele, o resto do app funciona igual.</p>
+    </div>
+    <a href="screenshots/assistente.png"><img src="screenshots/assistente.png" loading="lazy" width="524" height="936" alt="O painel do Assistente: ele quer inserir a tarefa Textura acrílica da fachada e espera um clique em Aprovar ou Recusar"></a>
+  </div>
+</section>
+
+<section class="folha" id="seguranca" aria-labelledby="t-seguranca">
+  <h2 id="t-seguranca">Segurança dos seus dados</h2>
+  <dl class="situacoes">
+    <div><dt>Onde ficam os arquivos</dt><dd>No seu computador. O app não tem servidor próprio. A internet serve para buscar atualizações e para o Assistente, quando você o usa.</dd></div>
+    <div><dt>Se algo der errado ao salvar</dt><dd>Na primeira vez que você salva em cada sessão, o app guarda uma cópia do arquivo como estava, com final <code>.bak</code>. Ela toma o lugar da cópia da sessão anterior.</dd></div>
+    <div><dt>Se o computador desligar</dt><dd>Ao reabrir o arquivo, o app oferece de volta as edições que não foram salvas. No Catálogo não há essa recuperação: ele salva sozinho.</dd></div>
+    <div><dt>Chaves e senhas</dt><dd>As chaves de API do Assistente ficam só no cofre do sistema (as Chaves do Mac ou o Gerenciador de Credenciais do Windows). A senha do Catálogo só é guardada se você pedir: no mesmo cofre ou, se ele recusar, nas preferências do app.</dd></div>
+    <div><dt>Atualizações</dt><dd>O app só instala uma versão nova se ela tiver a assinatura do projeto.</dd></div>
+    <div><dt>Esta página</dt><dd>Não tem cookies nem rastreamento. Ela consulta o GitHub, onde está hospedada, para mostrar a versão e as novidades.</dd></div>
+  </dl>
+</section>
+
+<section class="folha" id="limites" aria-labelledby="t-limites">
+  <h2 id="t-limites">Requisitos e limites</h2>
+  <p class="cuidado"><b>Trabalhe numa cópia.</b> Antes de mexer num cronograma importante, use <b>Arquivo › Salvar como</b> e dê outro nome. O <code>.bak</code> ajuda, mas guarda só o começo da última sessão em que você salvou.</p>
+  <div class="colunas">
+    <div>
+      <h3>O que precisa</h3>
+      <ul>
+        <li>Mac com chip Apple (M1 ou mais novo) e macOS 11 ou mais novo; ou Windows de 64 bits (x64). Em computadores ARM (Snapdragon), não foi testado.</li>
+        <li>Nada mais para abrir e salvar arquivos. Funciona sem internet.</li>
+        <li>Para o Catálogo: o banco de dados da empresa.</li>
+        <li>Para o Assistente: internet e uma conta na Anthropic ou na OpenAI.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>O que ele ainda não faz</h3>
+      <ul>
+        <li>Não roda em Mac com Intel, celular, tablet nem Linux.</li>
+        <li>Não abre arquivos com senha. Tire a senha no Project antes.</li>
+        <li>Não liga subprojetos nem compartilha recursos entre arquivos.</li>
+        <li>Não se conecta ao Project Online nem ao Project Server.</li>
+        <li>O Mac é a plataforma principal; o Windows é menos testado.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="folha" id="perguntas" aria-labelledby="t-perguntas">
+  <h2 id="t-perguntas">Perguntas frequentes</h2>
+  <div class="perguntas">
+    <details><summary>Preciso ter o Microsoft Project?</summary><p>Não. O app lê e grava o <code>.mpp</code> sozinho.</p></details>
+    <details><summary>O cliente vai conseguir abrir o arquivo no Project?</summary><p>Sim. Envie o <code>.mpp</code> salvo pelo app. Se a entrega for importante, veja antes, no capítulo 14 do manual, o que não vai para o arquivo.</p></details>
+    <details><summary>O nivelamento dá o mesmo resultado do Project?</summary><p>Não exatamente. Nos cronogramas do teste, o término da obra ficou, em média, a 0,9 dia do Project, mas há tarefas que saem em datas diferentes. Os números estão em <a href="#nivelamento">Nivelamento de recursos</a>.</p></details>
+    <details><summary>Funciona sem internet?</summary><p>Sim, para abrir, editar, nivelar, imprimir e salvar. Só as atualizações e o Assistente precisam dela. O Catálogo usa a rede da empresa.</p></details>
+    <details><summary>Meus cronogramas vão para algum servidor?</summary><p>Não, a não ser que você use o Catálogo, que é o banco da sua empresa, ou o Assistente, que envia à Anthropic ou à OpenAI o que consultar.</p></details>
+    <details><summary>O Assistente é obrigatório? Quanto custa?</summary><p>É opcional. O preço é o da Anthropic ou da OpenAI, cobrado por elas. O app mostra uma estimativa; o valor certo e o limite de gasto ficam no site da empresa.</p></details>
+    <details><summary>Como atualizo o app?</summary><p>Ele procura versões novas sozinho e, quando baixa uma, mostra <b>Reiniciar e atualizar</b>. Se houver algo não salvo, pergunta antes.</p></details>
+    <details><summary>Como desinstalo?</summary><p>No Mac, arraste o CronogramaReal da pasta Aplicativos para o Lixo. No Windows, use <b>Configurações › Aplicativos</b>. Os seus cronogramas continuam onde estão.</p></details>
+  </div>
+</section>
+
+<section class="folha" id="novidades" aria-labelledby="t-novidades">
+  <h2 id="t-novidades">Novidades</h2>
+  <div id="novidades-atual">
+    <p><a href="https://github.com/baku01/CronogramaReal-releases/releases/latest">Veja as novidades da última versão no GitHub</a>.</p>
+  </div>
+  <details class="anteriores">
+    <summary>Versões anteriores</summary>
+    <div id="anteriores">
+      <details data-versao="0.1.25">
+        <summary>0.1.25 (28/12/2026)</summary>
+        <div>
+          <ul>
+            <li>Assistente de IA direto pela API da Anthropic ou da OpenAI, sem instalar outro programa.</li>
+            <li>A chave fica no cofre de senhas do sistema, nunca em arquivo.</li>
+            <li>Custo estimado em cada resposta e aviso do que sai do computador antes do primeiro envio.</li>
+            <li>Opção <b>Sem raciocínio</b>, mais rápida e mais barata, nos modelos que a aceitam.</li>
+          </ul>
+        </div>
+      </details>
+      <details data-versao="0.1.24">
+        <summary>0.1.24 (28/12/2026)</summary>
+        <div>
+          <ul>
+            <li>Mais proteção ao salvar com duas janelas abertas e ao recuperar depois de uma falha.</li>
+            <li>Arquivos XML corrigidos: latência em porcentagem, custos, interrupções e trabalho por dia. Se você salvou um XML em versão anterior, abra o <code>.mpp</code> e salve o XML de novo.</li>
+            <li>No Catálogo, cada cronograma só é gravado no banco de onde veio.</li>
+            <li>Recursos com 0% de disponibilidade num período.</li>
+            <li>O Assistente também funciona com o Codex CLI.</li>
+          </ul>
+        </div>
+      </details>
+    </div>
+  </details>
+</section>
+
+<section class="folha" id="links" aria-labelledby="t-links">
+  <h2 id="t-links">Outros links</h2>
+  <ul class="links">
+    <li><a href="https://github.com/baku01/CronogramaReal-releases/releases">Todas as versões</a>, com os instaladores antigos.</li>
+    <li><a href="https://github.com/baku01/CronogramaReal-releases">Página do projeto no GitHub</a>, com mais detalhes técnicos.</li>
+    <li><b>cronoctl</b>, para quem usa o terminal e quer controlar o app aberto: <a href="https://github.com/baku01/CronogramaReal-releases/releases/latest/download/cronoctl-aarch64-apple-darwin.zip">para Mac</a> ou <a href="https://github.com/baku01/CronogramaReal-releases/releases/latest/download/cronoctl-x86_64-pc-windows-msvc.zip">para Windows</a>. Não é preciso para usar o app.</li>
+  </ul>
+</section>
+
+</main>
+
+<footer>
+  <p>Microsoft Project é marca da Microsoft. O CronogramaReal é um programa independente, sem ligação com a Microsoft.</p>
+  <p><a href="#baixar">Voltar aos downloads</a></p>
+</footer>
+</body>
+</html>
