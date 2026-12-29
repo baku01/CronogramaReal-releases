@@ -76,13 +76,13 @@ h4 { margin: 1.25rem 0 .4rem; font-size: 1rem; }
 /* Topo */
 .topo {
   display: grid; grid-template-columns: minmax(0, 33rem) minmax(0, 1fr); gap: 3rem; align-items: center;
-  max-width: 100rem; margin: 0 auto; padding: 3rem 0 3rem max(1.5rem, calc((100vw - 73rem) / 2));
+  width: min(73rem, 100% - 3rem); margin: 0 auto; padding: 3rem 0;
 }
 h1 { display: flex; align-items: center; gap: .9rem; margin: 0 0 1rem; font-size: clamp(1.9rem, 5vw, 2.75rem); letter-spacing: -.02em; }
 h1 img { width: 4.5rem; flex: none; }
 .frase { font-size: 1.25rem; line-height: 1.5; margin-bottom: 1.75rem; }
-.topo-tela { display: block; height: 34rem; overflow: hidden; border: 1px solid var(--linha); border-right: 0; border-radius: 6px 0 0 6px; }
-.topo-tela img { width: 62rem; max-width: none; }
+.topo-tela { display: block; overflow: hidden; border: 1px solid var(--linha); border-radius: 6px; }
+.topo-tela img { width: 100%; }
 
 .botoes { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; margin-bottom: 1rem; }
 .botao {
@@ -99,7 +99,7 @@ h1 img { width: 4.5rem; flex: none; }
 
 /* As seções, como as folhas do Status Report: título e linha vermelha. */
 .folha {
-  max-width: 73rem; margin: 0 auto 1.5rem; padding: 2rem 2.5rem 1.5rem;
+  width: min(73rem, 100% - 3rem); margin: 0 auto 1.5rem; padding: 2rem 2.5rem 1.5rem;
   background: var(--folha); border: 1px solid var(--linha); border-radius: 4px;
 }
 .folha > h2 { margin: 0 0 1.5rem; padding-bottom: .7rem; border-bottom: 3px solid var(--vermelho); font-size: 1.6rem; letter-spacing: -.01em; }
@@ -160,12 +160,12 @@ tbody th { font-weight: 400; }
 .num { font-weight: 600; font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; padding-right: 0; }
 .tabela { overflow-x: auto; }
 
-footer { max-width: 73rem; margin: 0 auto; padding: 1rem 2.5rem 3rem; color: var(--suave); font-size: .97rem; }
+footer { width: min(73rem, 100% - 3rem); margin: 0 auto; padding: 1rem 2.5rem 3rem; color: var(--suave); font-size: .97rem; }
 
 @media (max-width: 60rem) {
-  .topo { grid-template-columns: minmax(0, 1fr); gap: 2rem; padding: 2rem 1.5rem; }
-  .topo-tela { height: auto; border-right: 1px solid var(--linha); border-radius: 4px; }
-  .topo-tela img { width: 100%; }
+  .topo { grid-template-columns: minmax(0, 1fr); gap: 2rem; width: auto; padding: 2rem 1.5rem; }
+  .folha, footer { width: auto; }
+  .topo-tela { border-radius: 4px; }
   .colunas, .passos li, .manual { grid-template-columns: minmax(0, 1fr); }
   .colunas > a, .telas { position: static; }
   .colunas-assistente > a { max-width: 21rem; }
