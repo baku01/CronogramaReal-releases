@@ -130,7 +130,7 @@
     <div><dt>O cliente mandou um <code>.mpp</code> e você não tem o Project.</dt><dd>Abra, edite e salve. O arquivo volta para o cliente em <code>.mpp</code> e abre no Project.</dd></div>
     <div><dt>Você usa Mac.</dt><dd>O app é o mesmo no Mac e no Windows, sem máquina virtual.</dd></div>
     <div><dt>A mesma equipe está em três frentes na mesma semana.</dt><dd>O app mostra quem está com trabalho demais e reorganiza as tarefas para caber na equipe que existe.</dd></div>
-    <div><dt>Toda semana você monta o relatório da obra à mão.</dt><dd>O Status Report sai do próprio cronograma: avanço, curva-S, atrasos e histograma, prontos para o PDF.</dd></div>
+    <div><dt>Toda semana você monta o relatório da obra à mão.</dt><dd>O Status Report sai do próprio cronograma: avanço, curvas-S, atividades, histograma e atrasos, prontos para o PDF.</dd></div>
   </dl>
 </section>
 
@@ -165,7 +165,7 @@
       <span class="trilho" aria-hidden="true"><i></i></span>
       <div class="passo-texto"><h3>Entregue</h3>
       <p>Salve o <code>.mpp</code> para quem usa o Project e gere o <b>Status Report</b> em PDF para a reunião da semana.</p></div>
-      <a href="screenshots/status-report.png"><img src="screenshots/status-report.png" loading="lazy" width="1800" height="1125" alt="O Status Report Semanal com avanço atual, avanço planejado, desvio, término previsto e a curva-S"></a>
+      <a href="screenshots/status-report.png"><img src="screenshots/status-report.png" loading="lazy" width="1800" height="1125" alt="A capa do Status Report: avanço atual e término previsto, dois planejados com seus términos e a curva-S com as linhas de base, o plano de ação e a tendência"></a>
     </li>
   </ol>
   <p class="nota">As telas mostram obras de exemplo, com dados inventados. Clique numa imagem para vê-la inteira.</p>
@@ -223,15 +223,17 @@
     <div>
       <p>Com a linha de base guardada e o andamento informado, o Status Report da semana traz:</p>
       <ul>
-        <li>avanço atual, avanço planejado, desvio e término previsto;</li>
-        <li>curva-S e histograma de mão de obra, semana a semana;</li>
-        <li>todas as atividades atrasadas, com os dias de atraso, e as da próxima semana;</li>
-        <li>ocorrências, riscos, plano de ação e fotos, que você preenche.</li>
+        <li>capa com o avanço atual, os avanços planejados e os términos;</li>
+        <li>curva-S com as linhas de base, a da obra e a de cada frente;</li>
+        <li>as atividades da semana que passou e da que vem, com um farol em cada uma;</li>
+        <li>histograma de mão de obra e equipamentos, um para cada grupo;</li>
+        <li>inícios planejados contra os reais, atrasos por causa e responsável, e fotos.</li>
       </ul>
+      <p>A IA pode montar o relatório com você, perguntando no chat o que falta. Se preferir, preencha à mão. Ocorrências, riscos, plano de ação, efetivo, custos e fotos são informados por você.</p>
       <p>Há também relatórios de custo, recursos, marcos e valor agregado, impressão de A4 a A0 e exportação para o Excel.</p>
-      <p class="cuidado"><b>Ao cliente, envie só o <code>.mpp</code> ou o PDF.</b> O arquivo <code>.cronograma.json</code>, que fica ao lado do <code>.mpp</code>, guarda as ocorrências, os riscos e o plano de ação. O mesmo vale para os <code>.bak</code>.</p>
+      <p class="cuidado"><b>Ao cliente, envie só o <code>.mpp</code> ou o PDF.</b> O arquivo <code>.cronograma.json</code>, que fica ao lado do <code>.mpp</code>, guarda o que você preenche no Status Report: ocorrências, riscos, plano de ação, efetivo, custos, valores das curvas, anotações e legendas das fotos. O mesmo vale para os <code>.bak</code>.</p>
     </div>
-    <a href="screenshots/status-report-histograma.png"><img src="screenshots/status-report-histograma.png" loading="lazy" width="1800" height="1125" alt="A página Gestão de Recursos do Status Report, com o efetivo e as horas por semana: planejado, real e atualizado"></a>
+    <a href="screenshots/status-report-histograma.png"><img src="screenshots/status-report-histograma.png" loading="lazy" width="1800" height="1125" alt="O histograma do Status Report para a mão de obra na unidade: pessoas, homem-hora e pessoas por função, semana a semana"></a>
   </div>
 </section>
 
@@ -263,7 +265,7 @@
       <p>É uma conversa ao lado do cronograma. Peça “adicione pintura depois do reboco, com 5 dias”, pergunte quais tarefas são críticas ou descreva a obra para ele montar um cronograma inicial.</p>
       <p>No modo <b>Supervisionado</b>, que é o padrão, cada alteração espera a sua aprovação, e <b>Desfazer tudo</b> volta o que ele fez naquela resposta. Ele pode errar: confira datas, vínculos e recursos antes de entregar.</p>
       <h3>O que sai do computador</h3>
-      <p>O seu pedido, a conversa, os anexos e os dados do cronograma que ele consultar vão para a Anthropic ou para a OpenAI, conforme a sua escolha. Não use com um cronograma que o contrato proíba de compartilhar.</p>
+      <p>O seu pedido, a conversa, os anexos e os dados do cronograma e do Status Report que ele consultar vão para a Anthropic ou para a OpenAI, conforme a sua escolha. Não use com um cronograma que o contrato proíba de compartilhar.</p>
       <h3>Quem cobra</h3>
       <p><b>O uso da IA é pago à parte</b>, direto à Anthropic ou à OpenAI:</p>
       <ul>

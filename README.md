@@ -129,12 +129,14 @@ está no [**Manual do Usuário** (PDF)](https://github.com/baku01/CronogramaReal
 
 ### Acompanhamento e relatórios
 
-<img src="docs/screenshots/status-report.png" alt="Status Report semanal com os cartões de avanço e a curva-S" width="920">
+<img src="docs/screenshots/status-report.png" alt="A capa do Status Report: avanço atual e término previsto, dois planejados com seus términos e a curva-S com as linhas de base, o plano de ação e a tendência" width="920">
 
 - **Linha de base** e as linhas de base 1 a 10, andamento por % concluída e por datas reais, **Atualizar Projeto** e
   a comparação com o planejado.
-- **Status Report** semanal da obra, com indicadores, curva de avanço, histograma de recursos, todas as atividades
-  atrasadas (da mais atrasada para a menos) e as da próxima semana.
+- **Status Report** semanal da obra: capa com o avanço atual, os planejados e os términos; curva-S com as linhas de
+  base, da obra e de cada frente; atividades da semana que passou e da que vem, com farol; histograma de mão de obra e
+  equipamentos por grupo; inícios, atrasos por causa e responsável, e fotos. A IA pode montar o relatório com você,
+  perguntando no chat o que falta, ou você preenche à mão.
 - Painéis, relatórios de custo e de recursos, impressão de A4 a A0, exportação para CSV e Excel e **Copiar Imagem** do
   Gantt.
 - **Modos de exibição:** Gantt, Gantt de Controle, planilhas, uso por período, Gráfico de Recursos, Diagrama de Rede,
@@ -246,9 +248,9 @@ flowchart TB
   `.mpp` montado é lido e conferido tarefa por tarefa antes de ir para o disco, e a gravação é atômica.
 - **Assistente sob controle.** Ele só age pelas ferramentas do app (nunca no disco ou no terminal), cada edição entra
   no Desfazer e as que exigem confirmação esperam a sua aprovação.
-- **O que o Assistente envia.** O pedido, a conversa, os anexos e os dados do cronograma que ele consultar vão para a
-  Anthropic ou para a OpenAI, pela CLI ou pela API. Na API da OpenAI, o app pede que as respostas não sejam
-  armazenadas, mas ela pode manter registros por até 30 dias para detectar abuso. Na API da Anthropic, Claude Opus 5.6 e
+- **O que o Assistente envia.** O pedido, a conversa, os anexos e os dados do cronograma e do Status Report que ele
+  consultar vão para a Anthropic ou para a OpenAI, pela CLI ou pela API. Na API da OpenAI, o app pede que as respostas
+  não sejam armazenadas, mas ela pode manter registros por até 30 dias para detectar abuso. Na API da Anthropic, Claude Opus 5.6 e
   os modelos Claude Fable exigem retenção de 30 dias; conteúdo sinalizado por violar as regras pode ficar até 2 anos.
 - **Chaves de API.** Ficam só no cofre do sistema (Chaves do macOS ou Gerenciador de Credenciais do Windows), nunca em
   arquivo. Se o cofre recusar, a chave não é guardada.
@@ -275,7 +277,8 @@ O app procura uma versão nova alguns segundos depois de abrir e a cada 6 horas.
 - Fórmulas e listas de valores dos campos personalizados e a linha de base por período não vão para o `.mpp`.
 - **Arquivo ao lado do `.mpp`:** estilos de barra, tabelas e filtros próprios, relatórios próprios e os dados do Status
   Report ficam na pasta do app e em `Obra.mpp.cronograma.json`, gravado ao salvar. Leve os dois para outro computador,
-  mas **não mande o `.json` ao cliente**: ele traz ocorrências, riscos e plano de ação. Num cronograma do
+  mas **não mande o `.json` ao cliente**: ele guarda o que você preenche no Status Report (ocorrências, riscos, plano
+  de ação, efetivo, custos, valores das curvas, anotações e legendas das fotos). Num cronograma do
   catálogo, a cópia feita com Salvar como também leva esses dados no `.json` ao lado dela, e o cronograma aberto
   continua sendo o do banco. Se ela substituir um arquivo, fica também um `.cronograma.json.bak`, com os dados da obra
   substituída. Ao cliente, envie só o `.mpp` ou o PDF.
